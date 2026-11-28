@@ -1,0 +1,19 @@
+# Build output (IntelliJ / javac)
+out/
+bin/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Old build output kept locally, not for the repo
+_build-output/
+
+# Course briefs (PDF) stay local, not part of the repo
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
